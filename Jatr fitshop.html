@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detail produktu syrovátkového proteinu FitFuel Whey 1000 g. Dobrá rozpustnost, vysoký podíl bílkovin a více příchutí.">
+    <title>Jatr fitshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hlavicka" id="domu">
+        <div class="logo">Jatr fitshop</div>
+        <nav class="menu">
+            <a href="#domu">Domů</a>
+            <a href="#proteiny">Proteiny</a>
+            <a href="#shakery">Shakery</a>
+            <a href="#kosik">Košík (0)</a>
+        </nav>
+    </header>
+    <hr>
+    <main class="hlavni-obsah">
+        <section class="produkt-detail" id="proteiny">
+            <div class="produkt-obrazek">
+                <img src="protein.jpeg" alt="Černé balení syrovátkového proteinu FitFuel Whey 1000 g" width="400" lenght="400">
+            </div>
+
+            <div class="produkt-info">
+                <h1>Syrovátkový protein FitFuel Whey 1000 g</h1>
+                <p class="cena">690 Kč</p>
+                <p class="popis">
+                    Syrovátkový koncentrát pro doplnění bílkovin po tréninku i během dne. 
+                    Snadno se rozmíchá ve vodě nebo mléce a nezanechává hrudky.
+                </p>
+
+                <ul class="parametry">
+                    <li>Obsah bílkovin: 67 %</li>
+                    <li>Hmotnost balení: 1 000 g</li>
+                    <li>Doporučená dávka: 30 g</li>
+                </ul>
+
+                <form class="objednavka-form" action="#" method="post" id="kosik">
+                    <div class="form-skupina">
+                        <label for="prichut">Vyberte příchuť:</label>
+                        <select id="prichut" name="prichut">
+                            <option value="cokolada">Čokoláda</option>
+                            <option value="vanilka">Vanilka</option>
+                            <option value="jahoda">Jahoda</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-skupina">
+                        <label for="pocet">Počet kusů:</label>
+                        <input type="number" id="pocet" name="pocet" value="1" min="1" max="10">
+                    </div>
+
+                    <button type="submit" class="tlacitko-kosik">Přidat do košíku</button>
+                </form>
+            </div>
+        </section>
+        <section class="souvisejici-sekce">
+            <h2>Související produkty</h2>
+            <div class="souvisejici-seznam">
+                <article class="karta" id="shakery">
+                    <img src="shaker.jpeg" alt="Průhledný fitness shaker s černým víčkem o objemu 600 ml" width="
+                    100" height="100">
+                    <h3>Fitness shaker 600 ml</h3>
+                    <p class="karta-cena">160 Kč</p>
+                    <a href="#" class="tlacitko-detail">Zobrazit detail</a>
+                </article>
+
+                <article class="karta">
+                    <img src="kreatin.jpeg" alt="Balení kreatin monohydrátu 300 g" height="100" width="100">
+                    <h3>Kreatin monohydrát 300 g</h3>
+                    <p class="karta-cena">340 Kč</p>
+                    <a href="#" class="tlacitko-detail">Zobrazit detail</a>
+                </article>
+
+                <article class="karta">
+                    <img src="tycinka.jpeg" alt="Proteinová tyčinka v čokoládové polevě" height="100" width="100">
+                    <h3>Proteinová tyčinka 60 g</h3>
+                    <p class="karta-cena">55 Kč</p>
+                    <a href="#" class="tlacitko-detail">Zobrazit detail</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="paticka">
+        <p>Jatr fitshop 2026</p>
+    </footer>
+</body>
+</html>

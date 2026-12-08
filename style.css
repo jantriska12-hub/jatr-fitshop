@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 2;
+    color: #242323;
+    background-color: #f1eeee;
+}
+.hlavicka {
+    display: flex;
+    background-color: #000000;
+    justify-content: right;
+    color: #ffffff;
+    padding: 15px 30px;
+}
+.produkt-detail {
+    display: flex;
+}
+.produkt-info {
+    flex: 1;
+}
+.produkt-detail {
+    gap: 30px;
+}
+
+.produkt-obrazek{
+    flex: 1;
+}
+a:hover{
+    color:red
+}
+.souvisejici-seznam {
+    display: flex;
+    gap: 30px;
+}
+.paticka{
+    background-color: #000000;
+    color: #f1eeee;
+    padding: 10px;
+}
+@media (max-width: 768px) {
+    .hlavicka,
+    .produkt-detail {
+        flex-direction: column;
+    }
+}
+.produkt-obrazek img,
+.karta img {
+    max-width: 100%;
+    height: auto;
+}
